@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto Backup on Android 11 and lower (API <= 30).
+     Keep in sync with data_extraction_rules.xml. -->
+<full-backup-content>
+    <!-- Exclude Preferences DataStore used by SharedPreferencesAsync for Age Gate
+         verification so age classification is never restored across reinstalls.
+         Unrelated game progress in legacy FlutterSharedPreferences.xml remains eligible for backup. -->
+    <exclude domain="file" path="datastore" />
+    <exclude domain="file" path="datastore/FlutterSharedPreferences.preferences_pb" />
+</full-backup-content>

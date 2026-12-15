@@ -1,0 +1,93 @@
+{
+  "@@locale": "en",
+  "appName": "Mind Grid",
+  "appTagline": "Color Memory Puzzle",
+  "appDescription": "Challenge your visual memory by memorizing and reconstructing vibrant color patterns.",
+  "buttonPlay": "Play",
+  "buttonCampaign": "Campaign",
+  "buttonEndless": "Endless",
+  "buttonSettings": "Settings",
+  "buttonContinue": "Continue",
+  "buttonRestart": "Restart",
+  "buttonReplay": "Replay",
+  "buttonNextLevel": "Next Level",
+  "buttonRetry": "Retry",
+  "buttonClose": "Close",
+  "buttonCancel": "Cancel",
+  "buttonConfirm": "Confirm",
+  "buttonBack": "Back",
+  "livesCount": "Lives: {count}/3",
+  "@livesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "hintsCount": "Hints: {count}/2",
+  "@hintsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "mistakesCount": "Mistakes: {current}/3",
+  "@mistakesCount": {
+    "placeholders": {
+      "current": { "type": "int" }
+    }
+  },
+  "elapsedTime": "Time: {time}",
+  "@elapsedTime": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "chapterTitle": "Chapter {chapter}",
+  "@chapterTitle": {
+    "placeholders": {
+      "chapter": { "type": "int" }
+    }
+  },
+  "levelTitle": "Level {level}",
+  "@levelTitle": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "phaseMemorize": "Memorize the pattern!",
+  "phaseReconstruct": "Reconstruct the pattern",
+  "memorizeCountdown": "{seconds}s remaining",
+  "@memorizeCountdown": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "actionPeekPattern": "Peek Pattern (3s)",
+  "cellLocked": "Cell Locked",
+  "cellIncorrect": "Wrong color! Mistake recorded.",
+  "victoryTitle": "Level Complete!",
+  "gameOverTitle": "Out of Mistakes!",
+  "gameOverSubtitle": "You reached the 3-mistake limit for this session.",
+  "reviveWithAd": "Revive (+2 Mistakes)",
+  "adLoading": "Loading ad...",
+  "adNotReady": "Ad is not ready yet. Please try again.",
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "languageEnglish": "English",
+  "languageVietnamese": "Tiếng Việt",
+  "soundSfx": "Sound Effects",
+  "soundBgm": "Music",
+  "soundHaptics": "Haptic Feedback",
+  "privacyPolicy": "Privacy Policy",
+  "howToPlay": "How to Play",
+  "soundEnabled": "Sound: On",
+  "soundDisabled": "Sound: Off",
+  "hintAdTitle": "Free Hints Exhausted",
+  "hintAdMessage": "You have used all 2 free hints for this level. Watch a short rewarded video to get 1 additional hint?",
+  "replayAdTitle": "Free Replay Used",
+  "replayAdMessage": "You have used the free replay peek for this level. Watch a short rewarded video to peek at the pattern again for 3 seconds?",
+  "shieldRevivalTitle": "Out of Shields!",
+  "shieldRevivalMessage": "You ran out of shields! Watch a rewarded video to restore 3 shields and continue this level?",
+  "dailyPlayAdTitle": "Out of Daily Plays",
+  "dailyPlayAdMessage": "You have used all daily play attempts. Watch a short rewarded video to get 1 more play attempt now?",
+  "restartConfirmTitle": "Confirm Restart",
+  "restartConfirmMessage": "Are you sure you want to restart? Current progress will be lost and 1 daily play attempt will be consumed."
+}

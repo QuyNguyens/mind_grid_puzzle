@@ -1,0 +1,93 @@
+{
+  "@@locale": "vi",
+  "appName": "Mind Grid",
+  "appTagline": "Trò chơi ghi nhớ màu sắc",
+  "appDescription": "Thử thách trí nhớ thị giác qua việc ghi nhớ và tái hiện các bảng màu sinh động.",
+  "buttonPlay": "Chơi",
+  "buttonCampaign": "Chiến dịch",
+  "buttonEndless": "Vô tận",
+  "buttonSettings": "Cài đặt",
+  "buttonContinue": "Tiếp tục",
+  "buttonRestart": "Chơi lại",
+  "buttonReplay": "Xem lại mẫu",
+  "buttonNextLevel": "Màn tiếp theo",
+  "buttonRetry": "Thử lại",
+  "buttonClose": "Đóng",
+  "buttonCancel": "Hủy",
+  "buttonConfirm": "Xác nhận",
+  "buttonBack": "Quay lại",
+  "livesCount": "Lượt chơi: {count}/3",
+  "@livesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "hintsCount": "Gợi ý: {count}/2",
+  "@hintsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "mistakesCount": "Lỗi: {current}/3",
+  "@mistakesCount": {
+    "placeholders": {
+      "current": { "type": "int" }
+    }
+  },
+  "elapsedTime": "Thời gian: {time}",
+  "@elapsedTime": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "chapterTitle": "Chương {chapter}",
+  "@chapterTitle": {
+    "placeholders": {
+      "chapter": { "type": "int" }
+    }
+  },
+  "levelTitle": "Màn {level}",
+  "@levelTitle": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "phaseMemorize": "Ghi nhớ bảng màu!",
+  "phaseReconstruct": "Tái hiện lại bảng màu",
+  "memorizeCountdown": "Còn lại {seconds}s",
+  "@memorizeCountdown": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "actionPeekPattern": "Xem lại mẫu (3s)",
+  "cellLocked": "Ô đã khóa",
+  "cellIncorrect": "Sai màu! Đã ghi nhận lỗi.",
+  "victoryTitle": "Hoàn thành màn chơi!",
+  "gameOverTitle": "Hết lượt lỗi!",
+  "gameOverSubtitle": "Bạn đã chạm giới hạn 3 lỗi trong lượt chơi này.",
+  "reviveWithAd": "Hồi sinh (+2 Lượt lỗi)",
+  "adLoading": "Đang tải video...",
+  "adNotReady": "Quảng cáo chưa sẵn sàng. Vui lòng thử lại sau.",
+  "settingsTitle": "Cài đặt",
+  "settingsLanguage": "Ngôn ngữ",
+  "languageEnglish": "English",
+  "languageVietnamese": "Tiếng Việt",
+  "soundSfx": "Hiệu ứng âm thanh",
+  "soundBgm": "Nhạc nền",
+  "soundHaptics": "Rung phản hồi",
+  "privacyPolicy": "Chính sách quyền riêng tư",
+  "howToPlay": "Hướng dẫn cách chơi",
+  "soundEnabled": "Âm thanh: Bật",
+  "soundDisabled": "Âm thanh: Tắt",
+  "hintAdTitle": "Hết lượt gợi ý miễn phí",
+  "hintAdMessage": "Bạn đã sử dụng hết 2 lượt gợi ý miễn phí của màn chơi này. Xem video quảng cáo ngắn để nhận thêm 1 lượt gợi ý?",
+  "replayAdTitle": "Hết lượt xem lại miễn phí",
+  "replayAdMessage": "Bạn đã sử dụng lượt xem lại miễn phí của màn chơi này. Xem video quảng cáo ngắn để xem lại bảng mẫu trong 3 giây?",
+  "shieldRevivalTitle": "Hết khiên bảo vệ!",
+  "shieldRevivalMessage": "Bạn đã hết khiên! Xem quảng cáo để hồi phục 3 khiên và tiếp tục màn chơi?",
+  "dailyPlayAdTitle": "Hết lượt chơi hôm nay",
+  "dailyPlayAdMessage": "Bạn đã sử dụng hết lượt chơi hôm nay. Xem video quảng cáo ngắn để nhận thêm 1 lượt chơi ngay?",
+  "restartConfirmTitle": "Xác nhận chơi lại",
+  "restartConfirmMessage": "Bạn có chắc muốn chơi lại? Tiến trình hiện tại sẽ bị mất và bạn sẽ mất 1 lượt chơi hôm nay."
+}

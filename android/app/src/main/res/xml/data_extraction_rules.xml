@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cloud backup and device-to-device transfer on Android 12+ (API >= 31).
+     Keep in sync with backup_rules.xml. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude Preferences DataStore used by SharedPreferencesAsync for Age Gate
+             verification so age classification is never restored across reinstalls.
+             Unrelated game progress in legacy FlutterSharedPreferences.xml remains eligible for backup. -->
+        <exclude domain="file" path="datastore" />
+        <exclude domain="file" path="datastore/FlutterSharedPreferences.preferences_pb" />
+    </cloud-backup>
+    <device-transfer>
+        <!-- Exclude Age Gate verification from device-to-device transfer so a new
+             device or user must complete neutral age screening. -->
+        <exclude domain="file" path="datastore" />
+        <exclude domain="file" path="datastore/FlutterSharedPreferences.preferences_pb" />
+    </device-transfer>
+</data-extraction-rules>
